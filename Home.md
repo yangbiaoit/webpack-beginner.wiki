@@ -1,3 +1,6 @@
+   
+   [原文出处](http://www.jianshu.com/p/941bfaf13be1)
+
    webpack-dev-server是一个小型的node.js Express服务器,它使用webpack-dev-middleware中间件来为通过webpack打包生成的资源文件提供Web服务。它还有一个通过Socket.IO连接着webpack-dev-server服务器的小型运行时程序。webpack-dev-server发送关于编译状态的消息到客户端，客户端根据消息作出响应。
    
    简单来说，webpack-dev-server就是一个小型的静态文件服务器。使用它可以为webpack打包生成的资源文件提供Web服务。那么，它能给开发带来什么便利呢？
@@ -47,6 +50,3 @@ OK，things done!
 
 最后再插一句，我在将HMR和react-hot-loader结合使用的时候遇到了热替换不起作用的问题，即改变前端代码之后页面不是热替换而是冲刷。我在这里找到了答案。
 react-hot-loader/docs/troubleshooting.md
-
-
-解决方案
