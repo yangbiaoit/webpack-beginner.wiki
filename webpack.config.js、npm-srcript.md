@@ -99,9 +99,6 @@ module.exports = {
             }, {
                 //图片加载器雷同file-loader更适合图片可以将较小的图片转成base64，减少http请求
                 //如下配置，将小于8192byte的图片转成base64码
-                // base的好处可以看看这篇文章
-                // [页面图片优化](http://www.zhangxinxu.com/wordpress/2012/04/base64-url-image-%E5%9B%BE%E7%89%87-%E9%A1%B5%E9%9D%A2%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96/)
-                //
                 test: /\.(png|jpg|gif)$/,
                 loader: 'url-loader?limit=8192&name=./img/[hash].[ext]'
             }
