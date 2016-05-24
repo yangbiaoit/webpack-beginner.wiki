@@ -14,7 +14,7 @@ npm scripts 相关文档
    $ webpack -h
    //最基本的启动webpack方法，执行一次编译  for building once for development
    $ webpack
-   //增量编译，监听变动并进行自动实时打包更新 for continuous incremental build in development (fast!)       
+   //增量编译监听变动并进行自动实时打包更新for continuous incremental build in development (fast!)       
    $ webpack -w 或  --watch 
    // 压缩混淆脚本，对打包后的文件进行压缩，for building once for production (minification)
    $ webpack -p
